@@ -18,7 +18,7 @@ Here is a glimpse of the website's elegant design across different sections:
 
 ## 🎯 Purpose
 
-This project demonstrates the creation of a modern restaurant website with a focus on responsive design, user experience, and attractive visual presentation.
+adasda asd
 
 ---
 
